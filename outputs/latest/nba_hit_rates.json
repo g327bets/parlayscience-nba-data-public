@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-06",
     "slate_date": "2026-12-06",
-    "generated_at_et": "2026-12-06T15:43:02-05:00"
+    "generated_at_et": "2026-12-06T15:52:54-05:00"
   },
   "method": {
     "window": "last 10 games",
@@ -61,9 +61,37 @@
           "dvp_rank": 17,
           "dvp_n": 30,
           "position_group": "G",
-          "odds": -112,
-          "odds_display": "-112",
-          "sportsbook": "bet365",
+          "allowed_per_game": 59.2,
+          "allowed_rank": 23,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Jeremiah Fears",
+              "team": "NO",
+              "date": "12/02",
+              "value": 20.0,
+              "player_id": "5144091"
+            },
+            {
+              "name": "Amen Thompson",
+              "team": "HOU",
+              "date": "11/30",
+              "value": 22.0,
+              "player_id": "4684740"
+            },
+            {
+              "name": "Ty Jerome",
+              "team": "MEM",
+              "date": "11/29",
+              "value": 11.0,
+              "player_id": "4065733"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
+          "odds": -111,
+          "odds_display": "-111",
+          "sportsbook": "fanduel",
           "minutes_last10": 36.0,
           "games_played": 20,
           "projection": 36.72,
@@ -135,6 +163,34 @@
           "dvp_rank": 12,
           "dvp_n": 30,
           "position_group": "C",
+          "allowed_per_game": 12.1,
+          "allowed_rank": 2,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Derik Queen",
+              "team": "NO",
+              "date": "12/02",
+              "value": 12.0,
+              "player_id": "4869780"
+            },
+            {
+              "name": "Alperen Sengun",
+              "team": "HOU",
+              "date": "11/30",
+              "value": 27.0,
+              "player_id": "4871144"
+            },
+            {
+              "name": "Isaiah Stewart",
+              "team": "MEM",
+              "date": "11/29",
+              "value": 14.0,
+              "player_id": "4432810"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -117,
           "odds_display": "-117",
           "sportsbook": "draftkings",
@@ -209,6 +265,46 @@
           "dvp_rank": 12,
           "dvp_n": 30,
           "position_group": "C",
+          "allowed_per_game": 0.8,
+          "allowed_rank": 12,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Kel'el Ware",
+              "team": "MIL",
+              "date": "12/02",
+              "value": 0.0,
+              "player_id": "5105623"
+            },
+            {
+              "name": "Nic Claxton",
+              "team": "CHI",
+              "date": "12/01",
+              "value": 0.0,
+              "player_id": "4278067"
+            },
+            {
+              "name": "Bam Adebayo",
+              "team": "MIA",
+              "date": "11/27",
+              "value": 1.0,
+              "player_id": "4066261"
+            }
+          ],
+          "last5_made": [
+            2.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "last5_attempts": [
+            3.0,
+            3.0,
+            5.0,
+            2.0,
+            1.0
+          ],
           "odds": -205,
           "odds_display": "-205",
           "sportsbook": "fanatics",
@@ -283,6 +379,34 @@
           "dvp_rank": 27,
           "dvp_n": 30,
           "position_group": "G",
+          "allowed_per_game": 15.7,
+          "allowed_rank": 18,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Darius Acuff Jr.",
+              "team": "SAC",
+              "date": "12/02",
+              "value": 3.0,
+              "player_id": "5142620"
+            },
+            {
+              "name": "Darius Garland",
+              "team": "LAC",
+              "date": "12/01",
+              "value": 2.0,
+              "player_id": "4396907"
+            },
+            {
+              "name": "Keyonte George",
+              "team": "UTAH",
+              "date": "11/29",
+              "value": 3.0,
+              "player_id": "4433627"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -150,
           "odds_display": "-150",
           "sportsbook": "bet365",
@@ -293,7 +417,7 @@
           "pace_factor": 0.988,
           "minutes_projection": 22.9,
           "minutes_trend": 1.07,
-          "spread": 9.5,
+          "spread": 10.0,
           "back_to_back": false,
           "usage_up": false,
           "score": 10.624,
@@ -357,6 +481,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "F",
+          "allowed_per_game": 31.0,
+          "allowed_rank": 29,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Michael Porter Jr.",
+              "team": "BKN",
+              "date": "12/02",
+              "value": 9.0,
+              "player_id": "4278104"
+            },
+            {
+              "name": "Michael Porter Jr.",
+              "team": "BKN",
+              "date": "11/30",
+              "value": 13.0,
+              "player_id": "4278104"
+            },
+            {
+              "name": "Pete Nance",
+              "team": "MIL",
+              "date": "11/28",
+              "value": 7.0,
+              "player_id": "4397233"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -115,
           "odds_display": "-115",
           "sportsbook": "fanatics",
@@ -431,6 +583,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "G",
+          "allowed_per_game": 76.5,
+          "allowed_rank": 24,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Jeremiah Fears",
+              "team": "NO",
+              "date": "12/02",
+              "value": 30.0,
+              "player_id": "5144091"
+            },
+            {
+              "name": "Amen Thompson",
+              "team": "HOU",
+              "date": "11/30",
+              "value": 24.0,
+              "player_id": "4684740"
+            },
+            {
+              "name": "Ty Jerome",
+              "team": "MEM",
+              "date": "11/29",
+              "value": 15.0,
+              "player_id": "4065733"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -110,
           "odds_display": "-110",
           "sportsbook": "bet365",
@@ -505,6 +685,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "F",
+          "allowed_per_game": 26.7,
+          "allowed_rank": 16,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "De'Andre Hunter",
+              "team": "SAC",
+              "date": "12/02",
+              "value": 4.0,
+              "player_id": "4065732"
+            },
+            {
+              "name": "Brandon Ingram",
+              "team": "LAC",
+              "date": "12/01",
+              "value": 15.0,
+              "player_id": "3913176"
+            },
+            {
+              "name": "Brice Sensabaugh",
+              "team": "UTAH",
+              "date": "11/29",
+              "value": 4.0,
+              "player_id": "5105839"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -135,
           "odds_display": "-135",
           "sportsbook": "bet365",
@@ -515,7 +723,7 @@
           "pace_factor": 0.988,
           "minutes_projection": 21.3,
           "minutes_trend": 0.841,
-          "spread": 9.5,
+          "spread": 10.0,
           "back_to_back": false,
           "usage_up": false,
           "score": 9.783,
@@ -579,6 +787,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "G",
+          "allowed_per_game": 71.0,
+          "allowed_rank": 14,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Scoot Henderson",
+              "team": "POR",
+              "date": "12/03",
+              "value": 29.0,
+              "player_id": "4683678"
+            },
+            {
+              "name": "Brandin Podziemski",
+              "team": "GS",
+              "date": "12/01",
+              "value": 24.0,
+              "player_id": "4709138"
+            },
+            {
+              "name": "Devin Booker",
+              "team": "PHX",
+              "date": "11/29",
+              "value": 27.0,
+              "player_id": "3136193"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -115,
           "odds_display": "-115",
           "sportsbook": "fanduel",
@@ -593,80 +829,6 @@
           "back_to_back": false,
           "usage_up": true,
           "score": 9.77,
-          "on_graphic": true,
-          "verified": false,
-          "verification": {
-            "stats": {
-              "status": "confirmed",
-              "recount_hits": 8,
-              "detail": "game-log recount 8/10 matches"
-            },
-            "line": {
-              "status": "unverified",
-              "detail": "no ODDS_API_KEY set"
-            },
-            "sources": {
-              "hit_count": "ESPN box scores + ESPN player game logs",
-              "line_price": "Action Network + The Odds API"
-            }
-          }
-        },
-        {
-          "player_id": "4431767",
-          "player_name": "Christian Braun",
-          "player_full_name": "Christian Braun",
-          "first_name": "CHRISTIAN",
-          "last_name": "BRAUN",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png",
-          "team": "DEN",
-          "opponent": "vs SAC",
-          "kickoff": "2026-12-07T02:00:00.000Z",
-          "stat": "assists",
-          "prop_label": "ASSISTS",
-          "line": 2.5,
-          "line_display": "2.5",
-          "side": "over",
-          "hits": 8,
-          "of": 10,
-          "hit_display": "8",
-          "hit_rate": 0.8,
-          "season_hit_rate": 0.632,
-          "last5_hits": 4,
-          "avg_last10": 3.0,
-          "margin": 0.5,
-          "last5_values": [
-            3.0,
-            4.0,
-            3.0,
-            4.0,
-            2.0
-          ],
-          "last5_opponents": [
-            "@ CHI",
-            "vs DAL",
-            "@ UTAH",
-            "@ TOR",
-            "@ PHI"
-          ],
-          "season_avg": 2.63,
-          "season_hits": 12,
-          "dvp_rank": 29,
-          "dvp_n": 30,
-          "position_group": "G",
-          "odds": 110,
-          "odds_display": "+110",
-          "sportsbook": "betrivers",
-          "minutes_last10": 32.8,
-          "games_played": 19,
-          "projection": 2.93,
-          "matchup_factor": 1.109,
-          "pace_factor": 0.989,
-          "minutes_projection": 31.6,
-          "minutes_trend": 0.983,
-          "spread": 14.0,
-          "back_to_back": false,
-          "usage_up": true,
-          "score": 9.726,
           "on_graphic": true,
           "verified": false,
           "verification": {
@@ -727,6 +889,34 @@
           "dvp_rank": 9,
           "dvp_n": 30,
           "position_group": "C",
+          "allowed_per_game": 3.0,
+          "allowed_rank": 13,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Nic Claxton",
+              "team": "CHI",
+              "date": "12/03",
+              "value": 0.0,
+              "player_id": "4278067"
+            },
+            {
+              "name": "Ivica Zubac",
+              "team": "IND",
+              "date": "12/01",
+              "value": 1.0,
+              "player_id": "4017837"
+            },
+            {
+              "name": "Bam Adebayo",
+              "team": "MIA",
+              "date": "11/29",
+              "value": 3.0,
+              "player_id": "4066261"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -220,
           "odds_display": "-220",
           "sportsbook": "bet365",
@@ -801,6 +991,34 @@
           "dvp_rank": 28,
           "dvp_n": 30,
           "position_group": "G",
+          "allowed_per_game": 17.7,
+          "allowed_rank": 28,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Buddy Hield",
+              "team": "CHI",
+              "date": "12/03",
+              "value": 1.0,
+              "player_id": "2990984"
+            },
+            {
+              "name": "Aaron Nesmith",
+              "team": "IND",
+              "date": "12/01",
+              "value": 1.0,
+              "player_id": "4396909"
+            },
+            {
+              "name": "Davion Mitchell",
+              "team": "MIA",
+              "date": "11/29",
+              "value": 9.0,
+              "player_id": "4278053"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -125,
           "odds_display": "-125",
           "sportsbook": "betmgm",
@@ -815,6 +1033,108 @@
           "back_to_back": false,
           "usage_up": true,
           "score": 9.711,
+          "on_graphic": true,
+          "verified": false,
+          "verification": {
+            "stats": {
+              "status": "confirmed",
+              "recount_hits": 8,
+              "detail": "game-log recount 8/10 matches"
+            },
+            "line": {
+              "status": "unverified",
+              "detail": "no ODDS_API_KEY set"
+            },
+            "sources": {
+              "hit_count": "ESPN box scores + ESPN player game logs",
+              "line_price": "Action Network + The Odds API"
+            }
+          }
+        },
+        {
+          "player_id": "4431767",
+          "player_name": "Christian Braun",
+          "player_full_name": "Christian Braun",
+          "first_name": "CHRISTIAN",
+          "last_name": "BRAUN",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png",
+          "team": "DEN",
+          "opponent": "vs SAC",
+          "kickoff": "2026-12-07T02:00:00.000Z",
+          "stat": "ra",
+          "prop_label": "REB + AST",
+          "line": 6.5,
+          "line_display": "6.5",
+          "side": "over",
+          "hits": 8,
+          "of": 10,
+          "hit_display": "8",
+          "hit_rate": 0.8,
+          "season_hit_rate": 0.579,
+          "last5_hits": 4,
+          "avg_last10": 8.3,
+          "margin": 1.8,
+          "last5_values": [
+            11.0,
+            6.0,
+            11.0,
+            9.0,
+            7.0
+          ],
+          "last5_opponents": [
+            "@ CHI",
+            "vs DAL",
+            "@ UTAH",
+            "@ TOR",
+            "@ PHI"
+          ],
+          "season_avg": 7.32,
+          "season_hits": 11,
+          "dvp_rank": null,
+          "dvp_n": null,
+          "position_group": "G",
+          "allowed_per_game": 30.5,
+          "allowed_rank": 18,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Devin Booker",
+              "team": "PHX",
+              "date": "12/02",
+              "value": 9.0,
+              "player_id": "3136193"
+            },
+            {
+              "name": "Jeremiah Fears",
+              "team": "NO",
+              "date": "11/30",
+              "value": 9.0,
+              "player_id": "5144091"
+            },
+            {
+              "name": "Ayo Dosunmu",
+              "team": "MIN",
+              "date": "11/29",
+              "value": 12.0,
+              "player_id": "4397002"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
+          "odds": -134,
+          "odds_display": "-134",
+          "sportsbook": "draftkings",
+          "minutes_last10": 32.8,
+          "games_played": 19,
+          "projection": 7.91,
+          "matchup_factor": 1.063,
+          "pace_factor": 0.989,
+          "minutes_projection": 31.5,
+          "minutes_trend": 0.983,
+          "spread": 14.5,
+          "back_to_back": false,
+          "usage_up": true,
+          "score": 9.702,
           "on_graphic": false,
           "verified": false,
           "verification": {
@@ -875,6 +1195,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "F",
+          "allowed_per_game": 58.6,
+          "allowed_rank": 9,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Derrick Jones Jr.",
+              "team": "LAC",
+              "date": "12/02",
+              "value": 34.0,
+              "player_id": "3936099"
+            },
+            {
+              "name": "Toumani Camara",
+              "team": "POR",
+              "date": "12/01",
+              "value": 30.0,
+              "player_id": "4431736"
+            },
+            {
+              "name": "Domantas Sabonis",
+              "team": "SAC",
+              "date": "11/29",
+              "value": 33.0,
+              "player_id": "3155942"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -120,
           "odds_display": "-120",
           "sportsbook": "bet365",
@@ -949,6 +1297,34 @@
           "dvp_rank": 21,
           "dvp_n": 30,
           "position_group": "F",
+          "allowed_per_game": 42.7,
+          "allowed_rank": 15,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Matas Buzelis",
+              "team": "CHI",
+              "date": "12/03",
+              "value": 16.0,
+              "player_id": "4711294"
+            },
+            {
+              "name": "Pascal Siakam",
+              "team": "IND",
+              "date": "12/01",
+              "value": 38.0,
+              "player_id": "3149673"
+            },
+            {
+              "name": "Giannis Antetokounmpo",
+              "team": "MIA",
+              "date": "11/29",
+              "value": 36.0,
+              "player_id": "3032977"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -115,
           "odds_display": "-115",
           "sportsbook": "fanatics",
@@ -1023,9 +1399,37 @@
           "dvp_rank": 20,
           "dvp_n": 30,
           "position_group": "C",
-          "odds": -158,
-          "odds_display": "-158",
-          "sportsbook": "draftkings",
+          "allowed_per_game": 3.4,
+          "allowed_rank": 23,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Charles Bassey",
+              "team": "GS",
+              "date": "11/29",
+              "value": 0.0,
+              "player_id": "4397886"
+            },
+            {
+              "name": "Yves Missi",
+              "team": "NO",
+              "date": "11/27",
+              "value": 4.0,
+              "player_id": "5061589"
+            },
+            {
+              "name": "Alperen Sengun",
+              "team": "HOU",
+              "date": "11/23",
+              "value": 7.0,
+              "player_id": "4871144"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
+          "odds": -157,
+          "odds_display": "-157",
+          "sportsbook": "betrivers",
           "minutes_last10": 29.7,
           "games_played": 21,
           "projection": 2.88,
@@ -1097,6 +1501,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "F",
+          "allowed_per_game": 26.4,
+          "allowed_rank": 14,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Kyle Kuzma",
+              "team": "MIL",
+              "date": "12/02",
+              "value": 12.0,
+              "player_id": "3134907"
+            },
+            {
+              "name": "Matas Buzelis",
+              "team": "CHI",
+              "date": "12/01",
+              "value": 8.0,
+              "player_id": "4711294"
+            },
+            {
+              "name": "Jalen Johnson",
+              "team": "ATL",
+              "date": "11/29",
+              "value": 19.0,
+              "player_id": "4701230"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -128,
           "odds_display": "-128",
           "sportsbook": "fanduel",
@@ -1171,6 +1603,46 @@
           "dvp_rank": 13,
           "dvp_n": 30,
           "position_group": "F",
+          "allowed_per_game": 5.1,
+          "allowed_rank": 21,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Toumani Camara",
+              "team": "POR",
+              "date": "12/03",
+              "value": 4.0,
+              "player_id": "4431736"
+            },
+            {
+              "name": "Yaxel Lendeborg",
+              "team": "GS",
+              "date": "12/01",
+              "value": 4.0,
+              "player_id": "5175737"
+            },
+            {
+              "name": "Miles Bridges",
+              "team": "PHX",
+              "date": "11/29",
+              "value": 2.0,
+              "player_id": "4066383"
+            }
+          ],
+          "last5_made": [
+            2.0,
+            3.0,
+            3.0,
+            2.0,
+            3.0
+          ],
+          "last5_attempts": [
+            3.0,
+            7.0,
+            10.0,
+            5.0,
+            8.0
+          ],
           "odds": -125,
           "odds_display": "-125",
           "sportsbook": "fanduel",
@@ -1245,6 +1717,46 @@
           "dvp_rank": 22,
           "dvp_n": 30,
           "position_group": "C",
+          "allowed_per_game": 0.9,
+          "allowed_rank": 22,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Brook Lopez",
+              "team": "LAC",
+              "date": "12/01",
+              "value": 2.0,
+              "player_id": "3448"
+            },
+            {
+              "name": "Jusuf Nurkic",
+              "team": "UTAH",
+              "date": "11/29",
+              "value": 2.0,
+              "player_id": "3102530"
+            },
+            {
+              "name": "Steven Adams",
+              "team": "HOU",
+              "date": "11/25",
+              "value": 0.0,
+              "player_id": "2991235"
+            }
+          ],
+          "last5_made": [
+            1.0,
+            3.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "last5_attempts": [
+            2.0,
+            5.0,
+            2.0,
+            3.0,
+            2.0
+          ],
           "odds": 100,
           "odds_display": "+100",
           "sportsbook": "fanatics",
@@ -1253,9 +1765,9 @@
           "projection": 0.95,
           "matchup_factor": 1.078,
           "pace_factor": 0.988,
-          "minutes_projection": 33.3,
+          "minutes_projection": 33.1,
           "minutes_trend": 1.018,
-          "spread": 9.5,
+          "spread": 10.0,
           "back_to_back": false,
           "usage_up": false,
           "score": 9.565,
@@ -1319,6 +1831,46 @@
           "dvp_rank": 6,
           "dvp_n": 30,
           "position_group": "C",
+          "allowed_per_game": 0.6,
+          "allowed_rank": 5,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Donovan Clingan",
+              "team": "POR",
+              "date": "12/03",
+              "value": 0.0,
+              "player_id": "5105565"
+            },
+            {
+              "name": "Charles Bassey",
+              "team": "GS",
+              "date": "12/01",
+              "value": 0.0,
+              "player_id": "4397886"
+            },
+            {
+              "name": "Khaman Maluach",
+              "team": "PHX",
+              "date": "11/29",
+              "value": 0.0,
+              "player_id": "5203685"
+            }
+          ],
+          "last5_made": [
+            1.0,
+            1.0,
+            2.0,
+            2.0,
+            0.0
+          ],
+          "last5_attempts": [
+            2.0,
+            3.0,
+            4.0,
+            3.0,
+            1.0
+          ],
           "odds": -200,
           "odds_display": "-200",
           "sportsbook": "bet365",
@@ -1393,6 +1945,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "G",
+          "allowed_per_game": 80.1,
+          "allowed_rank": 6,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Kyrie Irving",
+              "team": "DAL",
+              "date": "12/02",
+              "value": 26.0,
+              "player_id": "6442"
+            },
+            {
+              "name": "Ausar Thompson",
+              "team": "DET",
+              "date": "11/29",
+              "value": 25.0,
+              "player_id": "4684742"
+            },
+            {
+              "name": "Trae Young",
+              "team": "WSH",
+              "date": "11/28",
+              "value": 29.0,
+              "player_id": "4277905"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -113,
           "odds_display": "-113",
           "sportsbook": "draftkings",
@@ -1467,6 +2047,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "G",
+          "allowed_per_game": 29.4,
+          "allowed_rank": 11,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Kobe Sanders",
+              "team": "LAC",
+              "date": "12/02",
+              "value": 7.0,
+              "player_id": "4702352"
+            },
+            {
+              "name": "Jrue Holiday",
+              "team": "POR",
+              "date": "12/01",
+              "value": 11.0,
+              "player_id": "3995"
+            },
+            {
+              "name": "Darius Acuff Jr.",
+              "team": "SAC",
+              "date": "11/29",
+              "value": 11.0,
+              "player_id": "5142620"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -140,
           "odds_display": "-140",
           "sportsbook": "bet365",
@@ -1541,6 +2149,34 @@
           "dvp_rank": 13,
           "dvp_n": 30,
           "position_group": "F",
+          "allowed_per_game": 8.0,
+          "allowed_rank": 15,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Kyle Kuzma",
+              "team": "MIL",
+              "date": "12/02",
+              "value": 4.0,
+              "player_id": "3134907"
+            },
+            {
+              "name": "Matas Buzelis",
+              "team": "CHI",
+              "date": "12/01",
+              "value": 3.0,
+              "player_id": "4711294"
+            },
+            {
+              "name": "Jalen Johnson",
+              "team": "ATL",
+              "date": "11/29",
+              "value": 7.0,
+              "player_id": "4701230"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -115,
           "odds_display": "-115",
           "sportsbook": "bet365",
@@ -1615,6 +2251,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "G",
+          "allowed_per_game": 82.4,
+          "allowed_rank": 8,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Kobe Sanders",
+              "team": "LAC",
+              "date": "12/02",
+              "value": 14.0,
+              "player_id": "4702352"
+            },
+            {
+              "name": "Jrue Holiday",
+              "team": "POR",
+              "date": "12/01",
+              "value": 21.0,
+              "player_id": "3995"
+            },
+            {
+              "name": "Darius Acuff Jr.",
+              "team": "SAC",
+              "date": "11/29",
+              "value": 42.0,
+              "player_id": "5142620"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -115,
           "odds_display": "-115",
           "sportsbook": "bet365",
@@ -1689,6 +2353,34 @@
           "dvp_rank": 27,
           "dvp_n": 30,
           "position_group": "F",
+          "allowed_per_game": 9.5,
+          "allowed_rank": 27,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Michael Porter Jr.",
+              "team": "BKN",
+              "date": "12/02",
+              "value": 2.0,
+              "player_id": "4278104"
+            },
+            {
+              "name": "Michael Porter Jr.",
+              "team": "BKN",
+              "date": "11/30",
+              "value": 5.0,
+              "player_id": "4278104"
+            },
+            {
+              "name": "Pete Nance",
+              "team": "MIL",
+              "date": "11/28",
+              "value": 3.0,
+              "player_id": "4397233"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -210,
           "odds_display": "-210",
           "sportsbook": "bet365",
@@ -1763,6 +2455,34 @@
           "dvp_rank": null,
           "dvp_n": null,
           "position_group": "F",
+          "allowed_per_game": 70.7,
+          "allowed_rank": 30,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Justin Edwards",
+              "team": "PHI",
+              "date": "12/02",
+              "value": 18.0,
+              "player_id": "4711297"
+            },
+            {
+              "name": "John Collins",
+              "team": "DET",
+              "date": "11/30",
+              "value": 37.0,
+              "player_id": "3908845"
+            },
+            {
+              "name": "Scottie Barnes",
+              "team": "TOR",
+              "date": "11/29",
+              "value": 51.0,
+              "player_id": "4433134"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -120,
           "odds_display": "-120",
           "sportsbook": "bet365",
@@ -1773,7 +2493,7 @@
           "pace_factor": 0.989,
           "minutes_projection": 19.5,
           "minutes_trend": 0.783,
-          "spread": 14.0,
+          "spread": 14.5,
           "back_to_back": false,
           "usage_up": true,
           "score": 9.037,
@@ -1837,6 +2557,34 @@
           "dvp_rank": 9,
           "dvp_n": 30,
           "position_group": "G",
+          "allowed_per_game": 13.6,
+          "allowed_rank": 5,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Mikel Brown Jr.",
+              "team": "BKN",
+              "date": "12/02",
+              "value": 3.0,
+              "player_id": "5101761"
+            },
+            {
+              "name": "Mikel Brown Jr.",
+              "team": "BKN",
+              "date": "11/30",
+              "value": 6.0,
+              "player_id": "5101761"
+            },
+            {
+              "name": "Ryan Rollins",
+              "team": "MIL",
+              "date": "11/28",
+              "value": 6.0,
+              "player_id": "4591725"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -155,
           "odds_display": "-155",
           "sportsbook": "betmgm",
@@ -1911,6 +2659,46 @@
           "dvp_rank": 28,
           "dvp_n": 30,
           "position_group": "C",
+          "allowed_per_game": 1.3,
+          "allowed_rank": 30,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Bam Adebayo",
+              "team": "MIA",
+              "date": "12/03",
+              "value": 2.0,
+              "player_id": "4066261"
+            },
+            {
+              "name": "Naz Reid",
+              "team": "CHA",
+              "date": "11/30",
+              "value": 2.0,
+              "player_id": "4396971"
+            },
+            {
+              "name": "Goga Bitadze",
+              "team": "ORL",
+              "date": "11/28",
+              "value": 0.0,
+              "player_id": "4348700"
+            }
+          ],
+          "last5_made": [
+            4.0,
+            1.0,
+            1.0,
+            2.0,
+            2.0
+          ],
+          "last5_attempts": [
+            4.0,
+            2.0,
+            4.0,
+            10.0,
+            5.0
+          ],
           "odds": -115,
           "odds_display": "-115",
           "sportsbook": "betrivers",
@@ -1985,6 +2773,46 @@
           "dvp_rank": 20,
           "dvp_n": 30,
           "position_group": "G",
+          "allowed_per_game": 7.9,
+          "allowed_rank": 16,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Terrence Shannon Jr.",
+              "team": "MIN",
+              "date": "12/02",
+              "value": 3.0,
+              "player_id": "4432847"
+            },
+            {
+              "name": "Devin Booker",
+              "team": "PHX",
+              "date": "12/01",
+              "value": 2.0,
+              "player_id": "3136193"
+            },
+            {
+              "name": "Brandin Podziemski",
+              "team": "GS",
+              "date": "11/29",
+              "value": 5.0,
+              "player_id": "4709138"
+            }
+          ],
+          "last5_made": [
+            4.0,
+            4.0,
+            4.0,
+            0.0,
+            0.0
+          ],
+          "last5_attempts": [
+            7.0,
+            6.0,
+            7.0,
+            5.0,
+            5.0
+          ],
           "odds": -190,
           "odds_display": "-190",
           "sportsbook": "bet365",
@@ -2059,6 +2887,34 @@
           "dvp_rank": 26,
           "dvp_n": 30,
           "position_group": "G",
+          "allowed_per_game": 16.1,
+          "allowed_rank": 23,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Davion Mitchell",
+              "team": "MIA",
+              "date": "12/03",
+              "value": 2.0,
+              "player_id": "4278053"
+            },
+            {
+              "name": "Coby White",
+              "team": "CHA",
+              "date": "11/30",
+              "value": 2.0,
+              "player_id": "4395651"
+            },
+            {
+              "name": "Desmond Bane",
+              "team": "ORL",
+              "date": "11/28",
+              "value": 3.0,
+              "player_id": "4066320"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
           "odds": -150,
           "odds_display": "-150",
           "sportsbook": "betmgm",
@@ -2133,6 +2989,46 @@
           "dvp_rank": 15,
           "dvp_n": 30,
           "position_group": "G",
+          "allowed_per_game": 7.8,
+          "allowed_rank": 14,
+          "allowed_n": 30,
+          "vs_opponent_recent": [
+            {
+              "name": "Ja'Kobe Walter",
+              "team": "TOR",
+              "date": "12/01",
+              "value": 1.0,
+              "player_id": "4684272"
+            },
+            {
+              "name": "Austin Reaves",
+              "team": "LAL",
+              "date": "11/30",
+              "value": 3.0,
+              "player_id": "4066457"
+            },
+            {
+              "name": "VJ Edgecombe",
+              "team": "PHI",
+              "date": "11/28",
+              "value": 1.0,
+              "player_id": "5124612"
+            }
+          ],
+          "last5_made": [
+            2.0,
+            5.0,
+            2.0,
+            2.0,
+            3.0
+          ],
+          "last5_attempts": [
+            9.0,
+            10.0,
+            4.0,
+            8.0,
+            8.0
+          ],
           "odds": -175,
           "odds_display": "-175",
           "sportsbook": "betrivers",
@@ -2141,9 +3037,9 @@
           "projection": 2.34,
           "matchup_factor": 1.003,
           "pace_factor": 0.988,
-          "minutes_projection": 35.2,
+          "minutes_projection": 35.1,
           "minutes_trend": 1.034,
-          "spread": 9.5,
+          "spread": 10.0,
           "back_to_back": false,
           "usage_up": true,
           "score": 8.613,
