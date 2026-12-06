@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-06",
     "slate_date": "2026-12-06",
-    "generated_at_et": "2026-12-06T17:37:04-05:00"
+    "generated_at_et": "2026-12-06T17:53:00-05:00"
   },
   "method": {
     "window": "last 10 games",
@@ -64,6 +64,7 @@
           "allowed_per_game": 59.2,
           "allowed_rank": 23,
           "allowed_n": 30,
+          "allowed_league_avg": 55.8,
           "vs_opponent_recent": [
             {
               "name": "Jeremiah Fears",
@@ -166,6 +167,7 @@
           "allowed_per_game": 12.1,
           "allowed_rank": 2,
           "allowed_n": 30,
+          "allowed_league_avg": 15.6,
           "vs_opponent_recent": [
             {
               "name": "Derik Queen",
@@ -268,6 +270,7 @@
           "allowed_per_game": 0.8,
           "allowed_rank": 12,
           "allowed_n": 30,
+          "allowed_league_avg": 0.9,
           "vs_opponent_recent": [
             {
               "name": "Kel'el Ware",
@@ -382,6 +385,7 @@
           "allowed_per_game": 4.2,
           "allowed_rank": 28,
           "allowed_n": 30,
+          "allowed_league_avg": 3.2,
           "vs_opponent_recent": [
             {
               "name": "Bam Adebayo",
@@ -407,8 +411,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -167,
-          "odds_display": "-167",
+          "odds": -186,
+          "odds_display": "-186",
           "sportsbook": "betrivers",
           "minutes_last10": 34.1,
           "games_played": 19,
@@ -484,6 +488,7 @@
           "allowed_per_game": 15.7,
           "allowed_rank": 18,
           "allowed_n": 30,
+          "allowed_league_avg": 15.1,
           "vs_opponent_recent": [
             {
               "name": "Darius Acuff Jr.",
@@ -519,7 +524,7 @@
           "pace_factor": 0.988,
           "minutes_projection": 22.9,
           "minutes_trend": 1.07,
-          "spread": 14.5,
+          "spread": 12.0,
           "back_to_back": false,
           "usage_up": false,
           "score": 10.624,
@@ -586,6 +591,7 @@
           "allowed_per_game": 6.9,
           "allowed_rank": 8,
           "allowed_n": 30,
+          "allowed_league_avg": 7.7,
           "vs_opponent_recent": [
             {
               "name": "Davion Mitchell",
@@ -700,6 +706,7 @@
           "allowed_per_game": 31.0,
           "allowed_rank": 29,
           "allowed_n": 30,
+          "allowed_league_avg": 26.9,
           "vs_opponent_recent": [
             {
               "name": "Michael Porter Jr.",
@@ -725,9 +732,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -113,
-          "odds_display": "-113",
-          "sportsbook": "fanduel",
+          "odds": -110,
+          "odds_display": "-110",
+          "sportsbook": "fanatics",
           "minutes_last10": 27.1,
           "games_played": 21,
           "projection": 7.52,
@@ -802,6 +809,7 @@
           "allowed_per_game": 76.5,
           "allowed_rank": 24,
           "allowed_n": 30,
+          "allowed_league_avg": 71.1,
           "vs_opponent_recent": [
             {
               "name": "Jeremiah Fears",
@@ -904,6 +912,7 @@
           "allowed_per_game": 26.7,
           "allowed_rank": 16,
           "allowed_n": 30,
+          "allowed_league_avg": 26.9,
           "vs_opponent_recent": [
             {
               "name": "De'Andre Hunter",
@@ -939,7 +948,7 @@
           "pace_factor": 0.988,
           "minutes_projection": 21.3,
           "minutes_trend": 0.841,
-          "spread": 14.5,
+          "spread": 12.0,
           "back_to_back": false,
           "usage_up": false,
           "score": 9.783,
@@ -1006,6 +1015,7 @@
           "allowed_per_game": 71.0,
           "allowed_rank": 14,
           "allowed_n": 30,
+          "allowed_league_avg": 71.0,
           "vs_opponent_recent": [
             {
               "name": "Scoot Henderson",
@@ -1041,113 +1051,11 @@
           "pace_factor": 1.006,
           "minutes_projection": 23.9,
           "minutes_trend": 1.038,
-          "spread": 2.0,
+          "spread": 2.5,
           "back_to_back": false,
           "usage_up": true,
           "score": 9.77,
           "on_graphic": true,
-          "verified": false,
-          "verification": {
-            "stats": {
-              "status": "confirmed",
-              "recount_hits": 8,
-              "detail": "game-log recount 8/10 matches"
-            },
-            "line": {
-              "status": "unverified",
-              "detail": "no ODDS_API_KEY set"
-            },
-            "sources": {
-              "hit_count": "ESPN box scores + ESPN player game logs",
-              "line_price": "Action Network + The Odds API"
-            }
-          }
-        },
-        {
-          "player_id": "4348700",
-          "player_name": "Goga Bitadze",
-          "player_full_name": "Goga Bitadze",
-          "first_name": "GOGA",
-          "last_name": "BITADZE",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png",
-          "team": "ORL",
-          "opponent": "@ CLE",
-          "kickoff": "2026-12-06T23:00:00.000Z",
-          "stat": "assists",
-          "prop_label": "ASSISTS",
-          "line": 0.5,
-          "line_display": "0.5",
-          "side": "over",
-          "hits": 8,
-          "of": 10,
-          "hit_display": "8",
-          "hit_rate": 0.8,
-          "season_hit_rate": 0.667,
-          "last5_hits": 4,
-          "avg_last10": 0.9,
-          "margin": 0.4,
-          "last5_values": [
-            1.0,
-            1.0,
-            1.0,
-            2.0,
-            0.0
-          ],
-          "last5_opponents": [
-            "@ WSH",
-            "vs DET",
-            "@ WSH",
-            "@ DET",
-            "@ DAL"
-          ],
-          "season_avg": 0.78,
-          "season_hits": 12,
-          "dvp_rank": 9,
-          "dvp_n": 30,
-          "position_group": "C",
-          "allowed_per_game": 3.0,
-          "allowed_rank": 13,
-          "allowed_n": 30,
-          "vs_opponent_recent": [
-            {
-              "name": "Nic Claxton",
-              "team": "CHI",
-              "date": "12/03",
-              "value": 0.0,
-              "player_id": "4278067"
-            },
-            {
-              "name": "Ivica Zubac",
-              "team": "IND",
-              "date": "12/01",
-              "value": 1.0,
-              "player_id": "4017837"
-            },
-            {
-              "name": "Bam Adebayo",
-              "team": "MIA",
-              "date": "11/29",
-              "value": 3.0,
-              "player_id": "4066261"
-            }
-          ],
-          "last5_made": null,
-          "last5_attempts": null,
-          "odds": -210,
-          "odds_display": "-210",
-          "sportsbook": "bet365",
-          "minutes_last10": 19.7,
-          "games_played": 18,
-          "projection": 0.94,
-          "matchup_factor": 0.942,
-          "pace_factor": 0.992,
-          "minutes_projection": 18.8,
-          "minutes_trend": 1.371,
-          "spread": 1.5,
-          "back_to_back": false,
-          "usage_up": true,
-          "score": 9.719,
-          "on_graphic": false,
           "verified": false,
           "verification": {
             "stats": {
@@ -1210,6 +1118,7 @@
           "allowed_per_game": 17.7,
           "allowed_rank": 28,
           "allowed_n": 30,
+          "allowed_league_avg": 15.3,
           "vs_opponent_recent": [
             {
               "name": "Buddy Hield",
@@ -1312,6 +1221,7 @@
           "allowed_per_game": 30.5,
           "allowed_rank": 18,
           "allowed_n": 30,
+          "allowed_league_avg": 30.4,
           "vs_opponent_recent": [
             {
               "name": "Devin Booker",
@@ -1414,6 +1324,7 @@
           "allowed_per_game": 58.6,
           "allowed_rank": 9,
           "allowed_n": 30,
+          "allowed_league_avg": 61.7,
           "vs_opponent_recent": [
             {
               "name": "Derrick Jones Jr.",
@@ -1439,9 +1350,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -120,
-          "odds_display": "-120",
-          "sportsbook": "fanatics",
+          "odds": -111,
+          "odds_display": "-111",
+          "sportsbook": "caesars",
           "minutes_last10": 31.1,
           "games_played": 18,
           "projection": 22.19,
@@ -1516,6 +1427,7 @@
           "allowed_per_game": 42.7,
           "allowed_rank": 15,
           "allowed_n": 30,
+          "allowed_league_avg": 43.0,
           "vs_opponent_recent": [
             {
               "name": "Matas Buzelis",
@@ -1541,9 +1453,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -120,
-          "odds_display": "-120",
-          "sportsbook": "betmgm",
+          "odds": -113,
+          "odds_display": "-113",
+          "sportsbook": "fanduel",
           "minutes_last10": 29.9,
           "games_played": 18,
           "projection": 16.8,
@@ -1618,6 +1530,7 @@
           "allowed_per_game": 3.4,
           "allowed_rank": 23,
           "allowed_n": 30,
+          "allowed_league_avg": 3.2,
           "vs_opponent_recent": [
             {
               "name": "Charles Bassey",
@@ -1643,8 +1556,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -148,
-          "odds_display": "-148",
+          "odds": -141,
+          "odds_display": "-141",
           "sportsbook": "betrivers",
           "minutes_last10": 29.7,
           "games_played": 21,
@@ -1720,6 +1633,7 @@
           "allowed_per_game": 26.4,
           "allowed_rank": 14,
           "allowed_n": 30,
+          "allowed_league_avg": 26.9,
           "vs_opponent_recent": [
             {
               "name": "Kyle Kuzma",
@@ -1745,9 +1659,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -130,
-          "odds_display": "-130",
-          "sportsbook": "fanduel",
+          "odds": -127,
+          "odds_display": "-127",
+          "sportsbook": "draftkings",
           "minutes_last10": 35.7,
           "games_played": 19,
           "projection": 14.2,
@@ -1822,6 +1736,7 @@
           "allowed_per_game": 5.1,
           "allowed_rank": 21,
           "allowed_n": 30,
+          "allowed_league_avg": 4.8,
           "vs_opponent_recent": [
             {
               "name": "Toumani Camara",
@@ -1869,7 +1784,7 @@
           "pace_factor": 1.006,
           "minutes_projection": 29.2,
           "minutes_trend": 1.062,
-          "spread": 2.0,
+          "spread": 2.5,
           "back_to_back": false,
           "usage_up": true,
           "score": 9.571,
@@ -1936,6 +1851,7 @@
           "allowed_per_game": 0.9,
           "allowed_rank": 22,
           "allowed_n": 30,
+          "allowed_league_avg": 0.9,
           "vs_opponent_recent": [
             {
               "name": "Brook Lopez",
@@ -1978,12 +1894,12 @@
           "sportsbook": "fanatics",
           "minutes_last10": 31.4,
           "games_played": 20,
-          "projection": 0.92,
+          "projection": 0.93,
           "matchup_factor": 1.078,
           "pace_factor": 0.988,
-          "minutes_projection": 32.1,
+          "minutes_projection": 32.7,
           "minutes_trend": 1.018,
-          "spread": 14.5,
+          "spread": 12.0,
           "back_to_back": false,
           "usage_up": false,
           "score": 9.565,
@@ -2050,6 +1966,7 @@
           "allowed_per_game": 80.1,
           "allowed_rank": 6,
           "allowed_n": 30,
+          "allowed_league_avg": 86.3,
           "vs_opponent_recent": [
             {
               "name": "Kyrie Irving",
@@ -2075,8 +1992,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -112,
-          "odds_display": "-112",
+          "odds": -113,
+          "odds_display": "-113",
           "sportsbook": "betrivers",
           "minutes_last10": 34.2,
           "games_played": 20,
@@ -2152,6 +2069,7 @@
           "allowed_per_game": 8.0,
           "allowed_rank": 15,
           "allowed_n": 30,
+          "allowed_league_avg": 8.3,
           "vs_opponent_recent": [
             {
               "name": "Kyle Kuzma",
@@ -2191,6 +2109,109 @@
           "back_to_back": false,
           "usage_up": true,
           "score": 9.449,
+          "on_graphic": false,
+          "verified": false,
+          "verification": {
+            "stats": {
+              "status": "confirmed",
+              "recount_hits": 8,
+              "detail": "game-log recount 8/10 matches"
+            },
+            "line": {
+              "status": "unverified",
+              "detail": "no ODDS_API_KEY set"
+            },
+            "sources": {
+              "hit_count": "ESPN box scores + ESPN player game logs",
+              "line_price": "Action Network + The Odds API"
+            }
+          }
+        },
+        {
+          "player_id": "4277847",
+          "player_name": "Wendell Carter",
+          "player_full_name": "Wendell Carter",
+          "first_name": "WENDELL",
+          "last_name": "CARTER",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png",
+          "team": "ORL",
+          "opponent": "@ CLE",
+          "kickoff": "2026-12-06T23:00:00.000Z",
+          "stat": "assists",
+          "prop_label": "ASSISTS",
+          "line": 1.5,
+          "line_display": "1.5",
+          "side": "over",
+          "hits": 8,
+          "of": 10,
+          "hit_display": "8",
+          "hit_rate": 0.8,
+          "season_hit_rate": 0.55,
+          "last5_hits": 5,
+          "avg_last10": 2.2,
+          "margin": 0.7,
+          "last5_values": [
+            3.0,
+            2.0,
+            4.0,
+            2.0,
+            2.0
+          ],
+          "last5_opponents": [
+            "@ WSH",
+            "vs DET",
+            "@ WSH",
+            "@ DET",
+            "@ DAL"
+          ],
+          "season_avg": 1.6,
+          "season_hits": 11,
+          "dvp_rank": 9,
+          "dvp_n": 30,
+          "position_group": "C",
+          "allowed_per_game": 3.0,
+          "allowed_rank": 13,
+          "allowed_n": 30,
+          "allowed_league_avg": 3.2,
+          "vs_opponent_recent": [
+            {
+              "name": "Nic Claxton",
+              "team": "CHI",
+              "date": "12/03",
+              "value": 0.0,
+              "player_id": "4278067"
+            },
+            {
+              "name": "Ivica Zubac",
+              "team": "IND",
+              "date": "12/01",
+              "value": 1.0,
+              "player_id": "4017837"
+            },
+            {
+              "name": "Bam Adebayo",
+              "team": "MIA",
+              "date": "11/29",
+              "value": 3.0,
+              "player_id": "4066261"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
+          "odds": -105,
+          "odds_display": "-105",
+          "sportsbook": "bet365",
+          "minutes_last10": 31.7,
+          "games_played": 20,
+          "projection": 2.14,
+          "matchup_factor": 0.942,
+          "pace_factor": 0.992,
+          "minutes_projection": 32.7,
+          "minutes_trend": 1.008,
+          "spread": 1.5,
+          "back_to_back": false,
+          "usage_up": true,
+          "score": 9.292,
           "on_graphic": false,
           "verified": false,
           "verification": {
@@ -2254,6 +2275,7 @@
           "allowed_per_game": 82.4,
           "allowed_rank": 8,
           "allowed_n": 30,
+          "allowed_league_avg": 86.3,
           "vs_opponent_recent": [
             {
               "name": "Kobe Sanders",
@@ -2356,6 +2378,7 @@
           "allowed_per_game": 9.5,
           "allowed_rank": 27,
           "allowed_n": 30,
+          "allowed_league_avg": 8.3,
           "vs_opponent_recent": [
             {
               "name": "Michael Porter Jr.",
@@ -2458,6 +2481,7 @@
           "allowed_per_game": 70.7,
           "allowed_rank": 30,
           "allowed_n": 30,
+          "allowed_league_avg": 61.7,
           "vs_opponent_recent": [
             {
               "name": "Justin Edwards",
@@ -2516,34 +2540,34 @@
           }
         },
         {
-          "player_id": "4397014",
-          "player_name": "Quentin Grimes",
-          "player_full_name": "Quentin Grimes",
-          "first_name": "QUENTIN",
-          "last_name": "GRIMES",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4397014.png",
+          "player_id": "3945274",
+          "player_name": "Luka Doncic",
+          "player_full_name": "Luka Doncic",
+          "first_name": "LUKA",
+          "last_name": "DONCIC",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/3945274.png",
           "team": "LAL",
           "opponent": "@ OKC",
           "kickoff": "2026-12-07T00:00:00.000Z",
-          "stat": "points",
-          "prop_label": "POINTS",
-          "line": 8.5,
-          "line_display": "8.5",
+          "stat": "assists",
+          "prop_label": "ASSISTS",
+          "line": 6.5,
+          "line_display": "6.5",
           "side": "over",
           "hits": 8,
           "of": 10,
           "hit_display": "8",
           "hit_rate": 0.8,
-          "season_hit_rate": 0.55,
-          "last5_hits": 3,
-          "avg_last10": 15.9,
-          "margin": 7.4,
+          "season_hit_rate": 0.75,
+          "last5_hits": 4,
+          "avg_last10": 7.8,
+          "margin": 1.3,
           "last5_values": [
-            9.0,
-            9.0,
-            7.0,
+            8.0,
+            8.0,
             6.0,
-            14.0
+            9.0,
+            11.0
           ],
           "last5_opponents": [
             "vs UTAH",
@@ -2552,53 +2576,54 @@
             "@ HOU",
             "@ NO"
           ],
-          "season_avg": 11.75,
-          "season_hits": 11,
-          "dvp_rank": 10,
+          "season_avg": 7.85,
+          "season_hits": 15,
+          "dvp_rank": 9,
           "dvp_n": 30,
           "position_group": "G",
-          "allowed_per_game": 50.1,
+          "allowed_per_game": 13.6,
           "allowed_rank": 5,
           "allowed_n": 30,
+          "allowed_league_avg": 15.3,
           "vs_opponent_recent": [
             {
               "name": "Mikel Brown Jr.",
               "team": "BKN",
               "date": "12/02",
-              "value": 24.0,
+              "value": 3.0,
               "player_id": "5101761"
             },
             {
               "name": "Mikel Brown Jr.",
               "team": "BKN",
               "date": "11/30",
-              "value": 9.0,
+              "value": 6.0,
               "player_id": "5101761"
             },
             {
               "name": "Ryan Rollins",
               "team": "MIL",
               "date": "11/28",
-              "value": 28.0,
+              "value": 6.0,
               "player_id": "4591725"
             }
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -129,
-          "odds_display": "-129",
-          "sportsbook": "betrivers",
-          "minutes_last10": 31.5,
+          "odds": -155,
+          "odds_display": "-155",
+          "sportsbook": "betmgm",
+          "minutes_last10": 36.6,
           "games_played": 20,
-          "projection": 11.43,
-          "matchup_factor": 0.963,
+          "projection": 7.79,
+          "matchup_factor": 0.955,
           "pace_factor": 0.999,
-          "minutes_projection": 27.4,
-          "minutes_trend": 0.94,
+          "minutes_projection": 36.5,
+          "minutes_trend": 1.005,
           "spread": 1.5,
           "back_to_back": false,
           "usage_up": false,
-          "score": 8.872,
+          "score": 9.029,
           "on_graphic": false,
           "verified": false,
           "verification": {
@@ -2606,6 +2631,109 @@
               "status": "confirmed",
               "recount_hits": 8,
               "detail": "game-log recount 8/10 matches"
+            },
+            "line": {
+              "status": "unverified",
+              "detail": "no ODDS_API_KEY set"
+            },
+            "sources": {
+              "hit_count": "ESPN box scores + ESPN player game logs",
+              "line_price": "Action Network + The Odds API"
+            }
+          }
+        },
+        {
+          "player_id": "3136196",
+          "player_name": "Trey Lyles",
+          "player_full_name": "Trey Lyles",
+          "first_name": "TREY",
+          "last_name": "LYLES",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/3136196.png",
+          "team": "MIN",
+          "opponent": "vs LAC",
+          "kickoff": "2026-12-07T00:00:00.000Z",
+          "stat": "points",
+          "prop_label": "POINTS",
+          "line": 7.5,
+          "line_display": "7.5",
+          "side": "over",
+          "hits": 7,
+          "of": 10,
+          "hit_display": "7",
+          "hit_rate": 0.7,
+          "season_hit_rate": 0.478,
+          "last5_hits": 3,
+          "avg_last10": 7.6,
+          "margin": 0.1,
+          "last5_values": [
+            9.0,
+            5.0,
+            9.0,
+            11.0,
+            5.0
+          ],
+          "last5_opponents": [
+            "@ OKC",
+            "vs MEM",
+            "@ SAC",
+            "@ POR",
+            "@ LAC"
+          ],
+          "season_avg": 6.65,
+          "season_hits": 11,
+          "dvp_rank": 15,
+          "dvp_n": 30,
+          "position_group": "F",
+          "allowed_per_game": 45.9,
+          "allowed_rank": 23,
+          "allowed_n": 30,
+          "allowed_league_avg": 43.0,
+          "vs_opponent_recent": [
+            {
+              "name": "Joan Beringer",
+              "team": "MIN",
+              "date": "12/02",
+              "value": 21.0,
+              "player_id": "5279133"
+            },
+            {
+              "name": "Miles Bridges",
+              "team": "PHX",
+              "date": "12/01",
+              "value": 18.0,
+              "player_id": "4066383"
+            },
+            {
+              "name": "Yaxel Lendeborg",
+              "team": "GS",
+              "date": "11/29",
+              "value": 26.0,
+              "player_id": "5175737"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
+          "odds": -110,
+          "odds_display": "-110",
+          "sportsbook": "betmgm",
+          "minutes_last10": 21.3,
+          "games_played": 23,
+          "projection": 9.43,
+          "matchup_factor": 0.978,
+          "pace_factor": 1.001,
+          "minutes_projection": 21.3,
+          "minutes_trend": 1.135,
+          "spread": 6.5,
+          "back_to_back": false,
+          "usage_up": true,
+          "score": 8.817,
+          "on_graphic": false,
+          "verified": false,
+          "verification": {
+            "stats": {
+              "status": "confirmed",
+              "recount_hits": 7,
+              "detail": "game-log recount 7/10 matches"
             },
             "line": {
               "status": "unverified",
@@ -2662,6 +2790,7 @@
           "allowed_per_game": 16.1,
           "allowed_rank": 23,
           "allowed_n": 30,
+          "allowed_league_avg": 15.1,
           "vs_opponent_recent": [
             {
               "name": "Davion Mitchell",
@@ -2764,6 +2893,7 @@
           "allowed_per_game": 52.4,
           "allowed_rank": 30,
           "allowed_n": 30,
+          "allowed_league_avg": 43.0,
           "vs_opponent_recent": [
             {
               "name": "Justin Edwards",
@@ -2866,6 +2996,7 @@
           "allowed_per_game": 8.8,
           "allowed_rank": 22,
           "allowed_n": 30,
+          "allowed_league_avg": 8.3,
           "vs_opponent_recent": [
             {
               "name": "Miles Bridges",
@@ -2968,6 +3099,7 @@
           "allowed_per_game": 7.8,
           "allowed_rank": 14,
           "allowed_n": 30,
+          "allowed_league_avg": 7.7,
           "vs_opponent_recent": [
             {
               "name": "Ja'Kobe Walter",
@@ -3010,12 +3142,12 @@
           "sportsbook": "betrivers",
           "minutes_last10": 35.8,
           "games_played": 21,
-          "projection": 2.2,
+          "projection": 2.24,
           "matchup_factor": 1.003,
           "pace_factor": 0.988,
-          "minutes_projection": 34.1,
+          "minutes_projection": 34.7,
           "minutes_trend": 1.034,
-          "spread": 14.5,
+          "spread": 12.0,
           "back_to_back": false,
           "usage_up": false,
           "score": 8.313,
