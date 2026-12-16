@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-16",
     "slate_date": "2026-12-16",
-    "generated_at_et": "2026-12-16T01:07:55-05:00"
+    "generated_at_et": "2026-12-16T01:49:02-05:00"
   },
   "method": {
     "window": "last 10 games",
@@ -444,90 +444,90 @@
           }
         },
         {
-          "player_id": "5142718",
-          "player_name": "AJ Dybantsa",
-          "player_full_name": "AJ Dybantsa",
-          "first_name": "AJ",
-          "last_name": "DYBANTSA",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/5142718.png",
-          "team": "WSH",
-          "opponent": "@ BOS",
-          "kickoff": "2026-12-17T00:00:00.000Z",
-          "stat": "rebounds",
-          "prop_label": "REBOUNDS",
-          "line": 5.5,
-          "line_display": "5.5",
+          "player_id": "4431893",
+          "player_name": "Jamison Battle",
+          "player_full_name": "Jamison Battle",
+          "first_name": "JAMISON",
+          "last_name": "BATTLE",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png",
+          "team": "TOR",
+          "opponent": "vs SAS",
+          "kickoff": "2026-12-17T00:30:00.000Z",
+          "stat": "pr",
+          "prop_label": "PTS + REB",
+          "line": 9.5,
+          "line_display": "9.5",
           "side": "over",
           "hits": 9,
           "of": 10,
           "hit_display": "9",
           "hit_rate": 0.9,
-          "season_hit_rate": 0.773,
-          "last5_hits": 4,
-          "avg_last10": 8.7,
-          "margin": 3.2,
+          "season_hit_rate": 0.68,
+          "last5_hits": 5,
+          "avg_last10": 15.6,
+          "margin": 6.1,
           "last5_values": [
-            14.0,
-            8.0,
-            10.0,
-            10.0,
-            4.0
+            17.0,
+            19.0,
+            25.0,
+            11.0,
+            26.0
           ],
           "last5_opponents": [
-            "@ MIA",
-            "@ NY",
-            "vs IND",
+            "@ SA",
             "vs CHA",
-            "@ BOS"
+            "@ MIL",
+            "@ OKC",
+            "@ CHA"
           ],
-          "season_avg": 7.55,
+          "season_avg": 12.72,
           "season_hits": 17,
-          "dvp_rank": 26,
-          "dvp_n": 30,
+          "dvp_rank": null,
+          "dvp_n": null,
           "position_group": "F",
-          "allowed_per_game": 23.6,
-          "allowed_rank": 30,
+          "allowed_per_game": 61.1,
+          "allowed_rank": 17,
           "allowed_n": 30,
-          "allowed_league_avg": 18.6,
+          "allowed_league_avg": 61.8,
           "vs_opponent_recent": [
             {
-              "name": "Anthony Davis",
-              "team": "WSH",
-              "date": "12/14",
-              "value": 13.0,
-              "player_id": "6583"
-            },
-            {
-              "name": "Trey Murphy III",
-              "team": "BKN",
+              "name": "Brandon Ingram",
+              "team": "LAC",
               "date": "12/13",
-              "value": 4.0,
-              "player_id": "4397688"
+              "value": 28.0,
+              "player_id": "3913176"
             },
             {
-              "name": "Victor Wembanyama",
-              "team": "SA",
+              "name": "Jayson Tatum",
+              "team": "BOS",
               "date": "12/11",
-              "value": 14.0,
-              "player_id": "5104157"
+              "value": 32.0,
+              "player_id": "4065648"
+            },
+            {
+              "name": "Cedric Coward",
+              "team": "MEM",
+              "date": "12/08",
+              "value": 25.0,
+              "player_id": "4903027"
             }
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -150,
-          "odds_display": "-150",
+          "odds": -115,
+          "odds_display": "-115",
           "sportsbook": "bet365",
-          "minutes_last10": 35.4,
-          "games_played": 22,
-          "projection": 9.17,
-          "matchup_factor": 1.068,
-          "pace_factor": 0.984,
-          "minutes_projection": 33.9,
-          "minutes_trend": 1.01,
-          "spread": 11.5,
+          "minutes_last10": 22.6,
+          "games_played": 25,
+          "projection": 16.89,
+          "matchup_factor": 0.951,
+          "pace_factor": 1.003,
+          "minutes_projection": 23.3,
+          "minutes_trend": 1.235,
+          "spread": 1.5,
           "back_to_back": false,
           "usage_up": true,
-          "score": 10.802,
+          "score": 10.754,
           "on_graphic": true,
           "verified": false,
           "verification": {
@@ -617,9 +617,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -114,
-          "odds_display": "-114",
-          "sportsbook": "fanduel",
+          "odds": -117,
+          "odds_display": "-117",
+          "sportsbook": "draftkings",
           "minutes_last10": 32.5,
           "games_played": 21,
           "projection": 13.83,
@@ -720,9 +720,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -132,
-          "odds_display": "-132",
-          "sportsbook": "betrivers",
+          "odds": -125,
+          "odds_display": "-125",
+          "sportsbook": "fanatics",
           "minutes_last10": 31.7,
           "games_played": 21,
           "projection": 14.78,
@@ -837,6 +837,109 @@
           "back_to_back": false,
           "usage_up": true,
           "score": 10.445,
+          "on_graphic": true,
+          "verified": false,
+          "verification": {
+            "stats": {
+              "status": "confirmed",
+              "recount_hits": 9,
+              "detail": "game-log recount 9/10 matches"
+            },
+            "line": {
+              "status": "unverified",
+              "detail": "no ODDS_API_KEY set"
+            },
+            "sources": {
+              "hit_count": "ESPN box scores + ESPN player game logs",
+              "line_price": "Action Network + The Odds API"
+            }
+          }
+        },
+        {
+          "player_id": "4395625",
+          "player_name": "RJ Barrett",
+          "player_full_name": "RJ Barrett",
+          "first_name": "RJ",
+          "last_name": "BARRETT",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png",
+          "team": "TOR",
+          "opponent": "vs SAS",
+          "kickoff": "2026-12-17T00:30:00.000Z",
+          "stat": "pa",
+          "prop_label": "PTS + AST",
+          "line": 19.5,
+          "line_display": "19.5",
+          "side": "over",
+          "hits": 9,
+          "of": 10,
+          "hit_display": "9",
+          "hit_rate": 0.9,
+          "season_hit_rate": 0.875,
+          "last5_hits": 5,
+          "avg_last10": 24.9,
+          "margin": 5.4,
+          "last5_values": [
+            36.0,
+            20.0,
+            27.0,
+            20.0,
+            21.0
+          ],
+          "last5_opponents": [
+            "@ PHI",
+            "vs NY",
+            "vs NY",
+            "@ MIL",
+            "@ OKC"
+          ],
+          "season_avg": 24.56,
+          "season_hits": 14,
+          "dvp_rank": null,
+          "dvp_n": null,
+          "position_group": "F",
+          "allowed_per_game": 50.9,
+          "allowed_rank": 14,
+          "allowed_n": 30,
+          "allowed_league_avg": 51.5,
+          "vs_opponent_recent": [
+            {
+              "name": "Brandon Ingram",
+              "team": "LAC",
+              "date": "12/13",
+              "value": 28.0,
+              "player_id": "3913176"
+            },
+            {
+              "name": "Jayson Tatum",
+              "team": "BOS",
+              "date": "12/11",
+              "value": 21.0,
+              "player_id": "4065648"
+            },
+            {
+              "name": "Cedric Coward",
+              "team": "MEM",
+              "date": "12/08",
+              "value": 21.0,
+              "player_id": "4903027"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
+          "odds": 100,
+          "odds_display": "+100",
+          "sportsbook": "bet365",
+          "minutes_last10": 33.9,
+          "games_played": 16,
+          "projection": 25.88,
+          "matchup_factor": 0.979,
+          "pace_factor": 1.003,
+          "minutes_projection": 33.0,
+          "minutes_trend": 0.998,
+          "spread": 1.5,
+          "back_to_back": false,
+          "usage_up": true,
+          "score": 10.41,
           "on_graphic": true,
           "verified": false,
           "verification": {
@@ -1043,7 +1146,7 @@
           "back_to_back": false,
           "usage_up": true,
           "score": 10.324,
-          "on_graphic": true,
+          "on_graphic": false,
           "verified": false,
           "verification": {
             "stats": {
@@ -1671,9 +1774,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -140,
-          "odds_display": "-140",
-          "sportsbook": "bet365",
+          "odds": -108,
+          "odds_display": "-108",
+          "sportsbook": "betrivers",
           "minutes_last10": 36.1,
           "games_played": 23,
           "projection": 9.11,
@@ -2140,6 +2243,109 @@
           }
         },
         {
+          "player_id": "4432241",
+          "player_name": "Jamal Shead",
+          "player_full_name": "Jamal Shead",
+          "first_name": "JAMAL",
+          "last_name": "SHEAD",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4432241.png",
+          "team": "TOR",
+          "opponent": "vs SAS",
+          "kickoff": "2026-12-17T00:30:00.000Z",
+          "stat": "pra",
+          "prop_label": "PTS + REB + AST",
+          "line": 12.5,
+          "line_display": "12.5",
+          "side": "over",
+          "hits": 8,
+          "of": 10,
+          "hit_display": "8",
+          "hit_rate": 0.8,
+          "season_hit_rate": 0.64,
+          "last5_hits": 4,
+          "avg_last10": 14.2,
+          "margin": 1.7,
+          "last5_values": [
+            33.0,
+            14.0,
+            16.0,
+            13.0,
+            3.0
+          ],
+          "last5_opponents": [
+            "@ SA",
+            "vs CHA",
+            "@ MIL",
+            "@ OKC",
+            "@ CHA"
+          ],
+          "season_avg": 15.64,
+          "season_hits": 16,
+          "dvp_rank": null,
+          "dvp_n": null,
+          "position_group": "G",
+          "allowed_per_game": 83.4,
+          "allowed_rank": 11,
+          "allowed_n": 30,
+          "allowed_league_avg": 85.8,
+          "vs_opponent_recent": [
+            {
+              "name": "Donovan Mitchell",
+              "team": "CLE",
+              "date": "12/15",
+              "value": 36.0,
+              "player_id": "3908809"
+            },
+            {
+              "name": "Darius Garland",
+              "team": "LAC",
+              "date": "12/13",
+              "value": 39.0,
+              "player_id": "4396907"
+            },
+            {
+              "name": "Derrick White",
+              "team": "BOS",
+              "date": "12/11",
+              "value": 25.0,
+              "player_id": "3078576"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
+          "odds": -112,
+          "odds_display": "-112",
+          "sportsbook": "bet365",
+          "minutes_last10": 22.0,
+          "games_played": 25,
+          "projection": 16.8,
+          "matchup_factor": 1.005,
+          "pace_factor": 1.003,
+          "minutes_projection": 23.9,
+          "minutes_trend": 1.059,
+          "spread": 1.5,
+          "back_to_back": false,
+          "usage_up": true,
+          "score": 9.698,
+          "on_graphic": false,
+          "verified": false,
+          "verification": {
+            "stats": {
+              "status": "confirmed",
+              "recount_hits": 8,
+              "detail": "game-log recount 8/10 matches"
+            },
+            "line": {
+              "status": "unverified",
+              "detail": "no ODDS_API_KEY set"
+            },
+            "sources": {
+              "hit_count": "ESPN box scores + ESPN player game logs",
+              "line_price": "Action Network + The Odds API"
+            }
+          }
+        },
+        {
           "player_id": "4066436",
           "player_name": "De'Anthony Melton",
           "player_full_name": "De'Anthony Melton",
@@ -2323,7 +2529,7 @@
           "pace_factor": 1.014,
           "minutes_projection": 31.1,
           "minutes_trend": 1.026,
-          "spread": 1.5,
+          "spread": 2.5,
           "back_to_back": false,
           "usage_up": true,
           "score": 9.664,
@@ -2541,422 +2747,10 @@
           "pace_factor": 1.014,
           "minutes_projection": 25.2,
           "minutes_trend": 1.324,
-          "spread": 1.5,
-          "back_to_back": false,
-          "usage_up": true,
-          "score": 9.625,
-          "on_graphic": false,
-          "verified": false,
-          "verification": {
-            "stats": {
-              "status": "confirmed",
-              "recount_hits": 8,
-              "detail": "game-log recount 8/10 matches"
-            },
-            "line": {
-              "status": "unverified",
-              "detail": "no ODDS_API_KEY set"
-            },
-            "sources": {
-              "hit_count": "ESPN box scores + ESPN player game logs",
-              "line_price": "Action Network + The Odds API"
-            }
-          }
-        },
-        {
-          "player_id": "5112087",
-          "player_name": "Jaylen Wells",
-          "player_full_name": "Jaylen Wells",
-          "first_name": "JAYLEN",
-          "last_name": "WELLS",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png",
-          "team": "MEM",
-          "opponent": "vs MIA",
-          "kickoff": "2026-12-17T01:00:00.000Z",
-          "stat": "rebounds",
-          "prop_label": "REBOUNDS",
-          "line": 2.5,
-          "line_display": "2.5",
-          "side": "over",
-          "hits": 8,
-          "of": 10,
-          "hit_display": "8",
-          "hit_rate": 0.8,
-          "season_hit_rate": 0.63,
-          "last5_hits": 4,
-          "avg_last10": 3.6,
-          "margin": 1.1,
-          "last5_values": [
-            3.0,
-            6.0,
-            4.0,
-            4.0,
-            0.0
-          ],
-          "last5_opponents": [
-            "@ DET",
-            "@ POR",
-            "vs SA",
-            "vs MIL",
-            "vs GS"
-          ],
-          "season_avg": 3.26,
-          "season_hits": 17,
-          "dvp_rank": 28,
-          "dvp_n": 30,
-          "position_group": "F",
-          "allowed_per_game": 16.9,
-          "allowed_rank": 8,
-          "allowed_n": 30,
-          "allowed_league_avg": 18.6,
-          "vs_opponent_recent": [
-            {
-              "name": "Jalen Smith",
-              "team": "CHI",
-              "date": "12/14",
-              "value": 7.0,
-              "player_id": "4397189"
-            },
-            {
-              "name": "OG Anunoby",
-              "team": "NY",
-              "date": "12/12",
-              "value": 8.0,
-              "player_id": "3934719"
-            },
-            {
-              "name": "Mario Hezonja",
-              "team": "CLE",
-              "date": "12/10",
-              "value": 5.0,
-              "player_id": "2995706"
-            }
-          ],
-          "last5_made": null,
-          "last5_attempts": null,
-          "odds": -125,
-          "odds_display": "-125",
-          "sportsbook": "bet365",
-          "minutes_last10": 24.4,
-          "games_played": 27,
-          "projection": 3.98,
-          "matchup_factor": 1.092,
-          "pace_factor": 1.012,
-          "minutes_projection": 24.4,
-          "minutes_trend": 0.913,
           "spread": 2.5,
           "back_to_back": false,
           "usage_up": true,
-          "score": 9.609,
-          "on_graphic": false,
-          "verified": false,
-          "verification": {
-            "stats": {
-              "status": "confirmed",
-              "recount_hits": 8,
-              "detail": "game-log recount 8/10 matches"
-            },
-            "line": {
-              "status": "unverified",
-              "detail": "no ODDS_API_KEY set"
-            },
-            "sources": {
-              "hit_count": "ESPN box scores + ESPN player game logs",
-              "line_price": "Action Network + The Odds API"
-            }
-          }
-        },
-        {
-          "player_id": "2991230",
-          "player_name": "Fred VanVleet",
-          "player_full_name": "Fred VanVleet",
-          "first_name": "FRED",
-          "last_name": "VANVLEET",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/2991230.png",
-          "team": "HOU",
-          "opponent": "vs MIL",
-          "kickoff": "2026-12-17T01:30:00.000Z",
-          "stat": "assists",
-          "prop_label": "ASSISTS",
-          "line": 5.5,
-          "line_display": "5.5",
-          "side": "over",
-          "hits": 8,
-          "of": 10,
-          "hit_display": "8",
-          "hit_rate": 0.8,
-          "season_hit_rate": 0.571,
-          "last5_hits": 4,
-          "avg_last10": 6.5,
-          "margin": 1.0,
-          "last5_values": [
-            3.0,
-            10.0,
-            8.0,
-            6.0,
-            7.0
-          ],
-          "last5_opponents": [
-            "vs PHI",
-            "vs LAL",
-            "vs PHX",
-            "@ LAC",
-            "@ CHI"
-          ],
-          "season_avg": 5.9,
-          "season_hits": 12,
-          "dvp_rank": 24,
-          "dvp_n": 30,
-          "position_group": "G",
-          "allowed_per_game": 16.6,
-          "allowed_rank": 25,
-          "allowed_n": 30,
-          "allowed_league_avg": 15.2,
-          "vs_opponent_recent": [
-            {
-              "name": "Walter Clayton Jr.",
-              "team": "DAL",
-              "date": "12/14",
-              "value": 1.0,
-              "player_id": "4896372"
-            },
-            {
-              "name": "Cam Spencer",
-              "team": "MEM",
-              "date": "12/12",
-              "value": 8.0,
-              "player_id": "4433083"
-            },
-            {
-              "name": "Immanuel Quickley",
-              "team": "TOR",
-              "date": "12/10",
-              "value": 11.0,
-              "player_id": "4395724"
-            }
-          ],
-          "last5_made": null,
-          "last5_attempts": null,
-          "odds": -130,
-          "odds_display": "-130",
-          "sportsbook": "bet365",
-          "minutes_last10": 29.3,
-          "games_played": 21,
-          "projection": 6.72,
-          "matchup_factor": 1.065,
-          "pace_factor": 0.999,
-          "minutes_projection": 27.5,
-          "minutes_trend": 0.95,
-          "spread": 14.5,
-          "back_to_back": false,
-          "usage_up": true,
-          "score": 9.608,
-          "on_graphic": false,
-          "verified": false,
-          "verification": {
-            "stats": {
-              "status": "confirmed",
-              "recount_hits": 8,
-              "detail": "game-log recount 8/10 matches"
-            },
-            "line": {
-              "status": "unverified",
-              "detail": "no ODDS_API_KEY set"
-            },
-            "sources": {
-              "hit_count": "ESPN box scores + ESPN player game logs",
-              "line_price": "Action Network + The Odds API"
-            }
-          }
-        },
-        {
-          "player_id": "4397424",
-          "player_name": "Neemias Queta",
-          "player_full_name": "Neemias Queta",
-          "first_name": "NEEMIAS",
-          "last_name": "QUETA",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4397424.png",
-          "team": "BOS",
-          "opponent": "vs WAS",
-          "kickoff": "2026-12-17T00:00:00.000Z",
-          "stat": "assists",
-          "prop_label": "ASSISTS",
-          "line": 1.5,
-          "line_display": "1.5",
-          "side": "over",
-          "hits": 8,
-          "of": 10,
-          "hit_display": "8",
-          "hit_rate": 0.8,
-          "season_hit_rate": 0.625,
-          "last5_hits": 4,
-          "avg_last10": 2.3,
-          "margin": 0.8,
-          "last5_values": [
-            0.0,
-            2.0,
-            3.0,
-            3.0,
-            4.0
-          ],
-          "last5_opponents": [
-            "vs CHA",
-            "@ DET",
-            "@ ATL",
-            "vs SA",
-            "vs WSH"
-          ],
-          "season_avg": 2.04,
-          "season_hits": 15,
-          "dvp_rank": 19,
-          "dvp_n": 30,
-          "position_group": "C",
-          "allowed_per_game": 4.0,
-          "allowed_rank": 26,
-          "allowed_n": 30,
-          "allowed_league_avg": 3.2,
-          "vs_opponent_recent": [
-            {
-              "name": "Luka Garza",
-              "team": "BOS",
-              "date": "12/14",
-              "value": 3.0,
-              "player_id": "4277951"
-            },
-            {
-              "name": "Naz Reid",
-              "team": "CHA",
-              "date": "12/12",
-              "value": 1.0,
-              "player_id": "4396971"
-            },
-            {
-              "name": "Ivica Zubac",
-              "team": "IND",
-              "date": "12/10",
-              "value": 1.0,
-              "player_id": "4017837"
-            }
-          ],
-          "last5_made": null,
-          "last5_attempts": null,
-          "odds": -190,
-          "odds_display": "-190",
-          "sportsbook": "bet365",
-          "minutes_last10": 24.9,
-          "games_played": 24,
-          "projection": 2.39,
-          "matchup_factor": 1.021,
-          "pace_factor": 0.984,
-          "minutes_projection": 23.0,
-          "minutes_trend": 1.004,
-          "spread": 11.5,
-          "back_to_back": false,
-          "usage_up": true,
-          "score": 9.594,
-          "on_graphic": false,
-          "verified": false,
-          "verification": {
-            "stats": {
-              "status": "confirmed",
-              "recount_hits": 8,
-              "detail": "game-log recount 8/10 matches"
-            },
-            "line": {
-              "status": "unverified",
-              "detail": "no ODDS_API_KEY set"
-            },
-            "sources": {
-              "hit_count": "ESPN box scores + ESPN player game logs",
-              "line_price": "Action Network + The Odds API"
-            }
-          }
-        },
-        {
-          "player_id": "3135045",
-          "player_name": "Grayson Allen",
-          "player_full_name": "Grayson Allen",
-          "first_name": "GRAYSON",
-          "last_name": "ALLEN",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/3135045.png",
-          "team": "CHA",
-          "opponent": "vs LAC",
-          "kickoff": "2026-12-17T00:00:00.000Z",
-          "stat": "pr",
-          "prop_label": "PTS + REB",
-          "line": 15.5,
-          "line_display": "15.5",
-          "side": "over",
-          "hits": 8,
-          "of": 10,
-          "hit_display": "8",
-          "hit_rate": 0.8,
-          "season_hit_rate": 0.65,
-          "last5_hits": 4,
-          "avg_last10": 18.1,
-          "margin": 2.6,
-          "last5_values": [
-            19.0,
-            17.0,
-            17.0,
-            15.0,
-            16.0
-          ],
-          "last5_opponents": [
-            "@ BOS",
-            "@ TOR",
-            "vs NY",
-            "@ WSH",
-            "vs TOR"
-          ],
-          "season_avg": 17.45,
-          "season_hits": 13,
-          "dvp_rank": null,
-          "dvp_n": null,
-          "position_group": "G",
-          "allowed_per_game": 70.7,
-          "allowed_rank": 15,
-          "allowed_n": 30,
-          "allowed_league_avg": 70.6,
-          "vs_opponent_recent": [
-            {
-              "name": "Stephon Castle",
-              "team": "SA",
-              "date": "12/13",
-              "value": 23.0,
-              "player_id": "4845367"
-            },
-            {
-              "name": "Fred VanVleet",
-              "team": "HOU",
-              "date": "12/10",
-              "value": 11.0,
-              "player_id": "2991230"
-            },
-            {
-              "name": "Terrence Shannon Jr.",
-              "team": "MIN",
-              "date": "12/06",
-              "value": 20.0,
-              "player_id": "4432847"
-            }
-          ],
-          "last5_made": null,
-          "last5_attempts": null,
-          "odds": -129,
-          "odds_display": "-129",
-          "sportsbook": "draftkings",
-          "minutes_last10": 29.7,
-          "games_played": 20,
-          "projection": 17.96,
-          "matchup_factor": 1.005,
-          "pace_factor": 0.992,
-          "minutes_projection": 29.5,
-          "minutes_trend": 1.092,
-          "spread": 3.5,
-          "back_to_back": false,
-          "usage_up": true,
-          "score": 9.544,
+          "score": 9.625,
           "on_graphic": false,
           "verified": false,
           "verification": {
