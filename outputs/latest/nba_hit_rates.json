@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-19",
     "slate_date": "2026-12-19",
-    "generated_at_et": "2026-12-19T12:17:49-05:00"
+    "generated_at_et": "2026-12-19T12:56:42-05:00"
   },
   "method": {
     "window": "last 10 games",
@@ -226,6 +226,109 @@
           }
         },
         {
+          "player_id": "5081727",
+          "player_name": "Sidy Cissoko",
+          "player_full_name": "Sidy Cissoko",
+          "first_name": "SIDY",
+          "last_name": "CISSOKO",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/5081727.png",
+          "team": "POR",
+          "opponent": "@ CHA",
+          "kickoff": "2026-12-19T23:00:00.000Z",
+          "stat": "ra",
+          "prop_label": "REB + AST",
+          "line": 4.5,
+          "line_display": "4.5",
+          "side": "over",
+          "hits": 8,
+          "of": 10,
+          "hit_display": "8",
+          "hit_rate": 0.8,
+          "season_hit_rate": 0.704,
+          "last5_hits": 4,
+          "avg_last10": 6.0,
+          "margin": 1.5,
+          "last5_values": [
+            7.0,
+            5.0,
+            12.0,
+            5.0,
+            4.0
+          ],
+          "last5_opponents": [
+            "vs MEM",
+            "@ DAL",
+            "vs ATL",
+            "vs DEN",
+            "@ IND"
+          ],
+          "season_avg": 5.7,
+          "season_hits": 19,
+          "dvp_rank": null,
+          "dvp_n": null,
+          "position_group": "G",
+          "allowed_per_game": 29.8,
+          "allowed_rank": 16,
+          "allowed_n": 30,
+          "allowed_league_avg": 30.1,
+          "vs_opponent_recent": [
+            {
+              "name": "Shai Gilgeous-Alexander",
+              "team": "OKC",
+              "date": "12/18",
+              "value": 6.0,
+              "player_id": "4278073"
+            },
+            {
+              "name": "Keaton Wagler",
+              "team": "LAC",
+              "date": "12/16",
+              "value": 5.0,
+              "player_id": "5254165"
+            },
+            {
+              "name": "Immanuel Quickley",
+              "team": "TOR",
+              "date": "12/14",
+              "value": 7.0,
+              "player_id": "4395724"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
+          "odds": -155,
+          "odds_display": "-155",
+          "sportsbook": "fanatics",
+          "minutes_last10": 27.7,
+          "games_played": 27,
+          "projection": 6.46,
+          "matchup_factor": 0.973,
+          "pace_factor": 1.008,
+          "minutes_projection": 25.6,
+          "minutes_trend": 0.997,
+          "spread": 4.5,
+          "back_to_back": false,
+          "usage_up": true,
+          "score": 9.385,
+          "on_graphic": true,
+          "verified": false,
+          "verification": {
+            "stats": {
+              "status": "confirmed",
+              "recount_hits": 8,
+              "detail": "game-log recount 8/10 matches"
+            },
+            "line": {
+              "status": "unverified",
+              "detail": "no ODDS_API_KEY set"
+            },
+            "sources": {
+              "hit_count": "ESPN box scores + ESPN player game logs",
+              "line_price": "Action Network + The Odds API"
+            }
+          }
+        },
+        {
           "player_id": "3138196",
           "player_name": "Cameron Johnson",
           "player_full_name": "Cameron Johnson",
@@ -296,8 +399,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -155,
-          "odds_display": "-155",
+          "odds": -165,
+          "odds_display": "-165",
           "sportsbook": "fanatics",
           "minutes_last10": 27.1,
           "games_played": 22,
@@ -317,109 +420,6 @@
               "status": "confirmed",
               "recount_hits": 8,
               "detail": "game-log recount 8/10 matches"
-            },
-            "line": {
-              "status": "unverified",
-              "detail": "no ODDS_API_KEY set"
-            },
-            "sources": {
-              "hit_count": "ESPN box scores + ESPN player game logs",
-              "line_price": "Action Network + The Odds API"
-            }
-          }
-        },
-        {
-          "player_id": "4431736",
-          "player_name": "Toumani Camara",
-          "player_full_name": "Toumani Camara",
-          "first_name": "TOUMANI",
-          "last_name": "CAMARA",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
-          "team": "POR",
-          "opponent": "@ CHA",
-          "kickoff": "2026-12-19T23:00:00.000Z",
-          "stat": "points",
-          "prop_label": "POINTS",
-          "line": 12.5,
-          "line_display": "12.5",
-          "side": "over",
-          "hits": 7,
-          "of": 10,
-          "hit_display": "7",
-          "hit_rate": 0.7,
-          "season_hit_rate": 0.556,
-          "last5_hits": 4,
-          "avg_last10": 15.1,
-          "margin": 2.6,
-          "last5_values": [
-            5.0,
-            17.0,
-            20.0,
-            13.0,
-            18.0
-          ],
-          "last5_opponents": [
-            "vs MEM",
-            "@ DAL",
-            "vs ATL",
-            "vs DEN",
-            "@ IND"
-          ],
-          "season_avg": 13.0,
-          "season_hits": 15,
-          "dvp_rank": 15,
-          "dvp_n": 30,
-          "position_group": "F",
-          "allowed_per_game": 41.8,
-          "allowed_rank": 11,
-          "allowed_n": 30,
-          "allowed_league_avg": 43.1,
-          "vs_opponent_recent": [
-            {
-              "name": "Jaylin Williams",
-              "team": "OKC",
-              "date": "12/18",
-              "value": 3.0,
-              "player_id": "4432823"
-            },
-            {
-              "name": "Brandon Ingram",
-              "team": "LAC",
-              "date": "12/16",
-              "value": 12.0,
-              "player_id": "3913176"
-            },
-            {
-              "name": "Scottie Barnes",
-              "team": "TOR",
-              "date": "12/14",
-              "value": 29.0,
-              "player_id": "4433134"
-            }
-          ],
-          "last5_made": null,
-          "last5_attempts": null,
-          "odds": -125,
-          "odds_display": "-125",
-          "sportsbook": "bet365",
-          "minutes_last10": 34.5,
-          "games_played": 27,
-          "projection": 16.14,
-          "matchup_factor": 0.998,
-          "pace_factor": 1.008,
-          "minutes_projection": 34.2,
-          "minutes_trend": 1.126,
-          "spread": 4.5,
-          "back_to_back": false,
-          "usage_up": true,
-          "score": 8.867,
-          "on_graphic": true,
-          "verified": false,
-          "verification": {
-            "stats": {
-              "status": "confirmed",
-              "recount_hits": 7,
-              "detail": "game-log recount 7/10 matches"
             },
             "line": {
               "status": "unverified",
