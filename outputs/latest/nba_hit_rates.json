@@ -4,7 +4,7 @@
   "week": {
     "label": "2026-12-28",
     "slate_date": "2026-12-28",
-    "generated_at_et": "2026-12-28T12:24:39-05:00"
+    "generated_at_et": "2026-12-28T13:10:59-05:00"
   },
   "method": {
     "window": "last 10 games",
@@ -90,8 +90,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -164,
-          "odds_display": "-164",
+          "odds": -177,
+          "odds_display": "-177",
           "sportsbook": "draftkings",
           "minutes_last10": 27.9,
           "games_played": 26,
@@ -205,8 +205,8 @@
             2.0,
             4.0
           ],
-          "odds": -155,
-          "odds_display": "-155",
+          "odds": -165,
+          "odds_display": "-165",
           "sportsbook": "fanatics",
           "minutes_last10": 31.4,
           "games_played": 31,
@@ -308,9 +308,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -150,
-          "odds_display": "-150",
-          "sportsbook": "bet365",
+          "odds": -140,
+          "odds_display": "-140",
+          "sportsbook": "fanatics",
           "minutes_last10": 22.7,
           "games_played": 30,
           "projection": 6.09,
@@ -411,8 +411,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -119,
-          "odds_display": "-119",
+          "odds": -115,
+          "odds_display": "-115",
           "sportsbook": "draftkings",
           "minutes_last10": 32.1,
           "games_played": 29,
@@ -514,8 +514,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -180,
-          "odds_display": "-180",
+          "odds": -150,
+          "odds_display": "-150",
           "sportsbook": "bet365",
           "minutes_last10": 19.6,
           "games_played": 27,
@@ -629,9 +629,9 @@
             3.0,
             4.0
           ],
-          "odds": -212,
-          "odds_display": "-212",
-          "sportsbook": "draftkings",
+          "odds": -195,
+          "odds_display": "-195",
+          "sportsbook": "fanatics",
           "minutes_last10": 23.8,
           "games_played": 18,
           "projection": 1.18,
@@ -732,9 +732,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -113,
-          "odds_display": "-113",
-          "sportsbook": "draftkings",
+          "odds": -110,
+          "odds_display": "-110",
+          "sportsbook": "fanatics",
           "minutes_last10": 27.3,
           "games_played": 26,
           "projection": 10.24,
@@ -746,109 +746,6 @@
           "back_to_back": false,
           "usage_up": true,
           "score": 8.865,
-          "on_graphic": true,
-          "verified": false,
-          "verification": {
-            "stats": {
-              "status": "confirmed",
-              "recount_hits": 7,
-              "detail": "game-log recount 7/10 matches"
-            },
-            "line": {
-              "status": "unverified",
-              "detail": "no ODDS_API_KEY set"
-            },
-            "sources": {
-              "hit_count": "ESPN box scores + ESPN player game logs",
-              "line_price": "Action Network + The Odds API"
-            }
-          }
-        },
-        {
-          "player_id": "5093267",
-          "player_name": "Collin Murray-Boyles",
-          "player_full_name": "Collin Murray-Boyles",
-          "first_name": "COLLIN",
-          "last_name": "MURRAY-BOYLES",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
-          "team": "TOR",
-          "opponent": "vs NOP",
-          "kickoff": "2026-12-29T00:30:00.000Z",
-          "stat": "points",
-          "prop_label": "POINTS",
-          "line": 13.5,
-          "line_display": "13.5",
-          "side": "over",
-          "hits": 7,
-          "of": 10,
-          "hit_display": "7",
-          "hit_rate": 0.7,
-          "season_hit_rate": 0.44,
-          "last5_hits": 4,
-          "avg_last10": 14.9,
-          "margin": 1.4,
-          "last5_values": [
-            17.0,
-            20.0,
-            22.0,
-            14.0,
-            12.0
-          ],
-          "last5_opponents": [
-            "vs GS",
-            "vs HOU",
-            "@ WSH",
-            "@ MEM",
-            "@ ORL"
-          ],
-          "season_avg": 11.4,
-          "season_hits": 11,
-          "dvp_rank": 8,
-          "dvp_n": 30,
-          "position_group": "F",
-          "allowed_per_game": 46.0,
-          "allowed_rank": 24,
-          "allowed_n": 30,
-          "allowed_league_avg": 42.9,
-          "vs_opponent_recent": [
-            {
-              "name": "Julius Randle",
-              "team": "BKN",
-              "date": "12/26",
-              "value": 33.0,
-              "player_id": "3064514"
-            },
-            {
-              "name": "Cedric Coward",
-              "team": "MEM",
-              "date": "12/21",
-              "value": 18.0,
-              "player_id": "4903027"
-            },
-            {
-              "name": "Victor Wembanyama",
-              "team": "SA",
-              "date": "12/20",
-              "value": 27.0,
-              "player_id": "5104157"
-            }
-          ],
-          "last5_made": null,
-          "last5_attempts": null,
-          "odds": -135,
-          "odds_display": "-135",
-          "sportsbook": "betmgm",
-          "minutes_last10": 26.2,
-          "games_played": 25,
-          "projection": 17.18,
-          "matchup_factor": 0.966,
-          "pace_factor": 1.016,
-          "minutes_projection": 27.6,
-          "minutes_trend": 1.185,
-          "spread": 3.5,
-          "back_to_back": false,
-          "usage_up": true,
-          "score": 8.814,
           "on_graphic": true,
           "verified": false,
           "verification": {
@@ -950,8 +847,8 @@
             7.0,
             7.0
           ],
-          "odds": -105,
-          "odds_display": "-105",
+          "odds": 110,
+          "odds_display": "+110",
           "sportsbook": "betmgm",
           "minutes_last10": 22.7,
           "games_played": 27,
@@ -964,6 +861,121 @@
           "back_to_back": false,
           "usage_up": true,
           "score": 8.771,
+          "on_graphic": true,
+          "verified": false,
+          "verification": {
+            "stats": {
+              "status": "confirmed",
+              "recount_hits": 7,
+              "detail": "game-log recount 7/10 matches"
+            },
+            "line": {
+              "status": "unverified",
+              "detail": "no ODDS_API_KEY set"
+            },
+            "sources": {
+              "hit_count": "ESPN box scores + ESPN player game logs",
+              "line_price": "Action Network + The Odds API"
+            }
+          }
+        },
+        {
+          "player_id": "5093267",
+          "player_name": "Collin Murray-Boyles",
+          "player_full_name": "Collin Murray-Boyles",
+          "first_name": "COLLIN",
+          "last_name": "MURRAY-BOYLES",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png",
+          "team": "TOR",
+          "opponent": "vs NOP",
+          "kickoff": "2026-12-29T00:30:00.000Z",
+          "stat": "threes",
+          "prop_label": "MADE THREES",
+          "line": 0.5,
+          "line_display": "0.5",
+          "side": "over",
+          "hits": 7,
+          "of": 10,
+          "hit_display": "7",
+          "hit_rate": 0.7,
+          "season_hit_rate": 0.52,
+          "last5_hits": 4,
+          "avg_last10": 0.7,
+          "margin": 0.2,
+          "last5_values": [
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "last5_opponents": [
+            "vs GS",
+            "vs HOU",
+            "@ WSH",
+            "@ MEM",
+            "@ ORL"
+          ],
+          "season_avg": 0.56,
+          "season_hits": 13,
+          "dvp_rank": 10,
+          "dvp_n": 30,
+          "position_group": "F",
+          "allowed_per_game": 5.0,
+          "allowed_rank": 20,
+          "allowed_n": 30,
+          "allowed_league_avg": 4.9,
+          "vs_opponent_recent": [
+            {
+              "name": "Julius Randle",
+              "team": "BKN",
+              "date": "12/26",
+              "value": 3.0,
+              "player_id": "3064514"
+            },
+            {
+              "name": "Cedric Coward",
+              "team": "MEM",
+              "date": "12/21",
+              "value": 4.0,
+              "player_id": "4903027"
+            },
+            {
+              "name": "Victor Wembanyama",
+              "team": "SA",
+              "date": "12/20",
+              "value": 0.0,
+              "player_id": "5104157"
+            }
+          ],
+          "last5_made": [
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "last5_attempts": [
+            1.0,
+            2.0,
+            1.0,
+            1.0,
+            2.0
+          ],
+          "odds": -105,
+          "odds_display": "-105",
+          "sportsbook": "fanatics",
+          "minutes_last10": 26.2,
+          "games_played": 25,
+          "projection": 0.67,
+          "matchup_factor": 0.927,
+          "pace_factor": 1.016,
+          "minutes_projection": 27.6,
+          "minutes_trend": 1.185,
+          "spread": 3.5,
+          "back_to_back": false,
+          "usage_up": true,
+          "score": 8.657,
           "on_graphic": true,
           "verified": false,
           "verification": {
@@ -1053,8 +1065,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -135,
-          "odds_display": "-135",
+          "odds": -130,
+          "odds_display": "-130",
           "sportsbook": "draftkings",
           "minutes_last10": 31.6,
           "games_played": 31,
@@ -1068,121 +1080,6 @@
           "usage_up": true,
           "score": 8.642,
           "on_graphic": true,
-          "verified": false,
-          "verification": {
-            "stats": {
-              "status": "confirmed",
-              "recount_hits": 7,
-              "detail": "game-log recount 7/10 matches"
-            },
-            "line": {
-              "status": "unverified",
-              "detail": "no ODDS_API_KEY set"
-            },
-            "sources": {
-              "hit_count": "ESPN box scores + ESPN player game logs",
-              "line_price": "Action Network + The Odds API"
-            }
-          }
-        },
-        {
-          "player_id": "4065648",
-          "player_name": "Jayson Tatum",
-          "player_full_name": "Jayson Tatum",
-          "first_name": "JAYSON",
-          "last_name": "TATUM",
-          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
-          "team": "BOS",
-          "opponent": "vs CLE",
-          "kickoff": "2026-12-29T01:00:00.000Z",
-          "stat": "threes",
-          "prop_label": "MADE THREES",
-          "line": 2.5,
-          "line_display": "2.5",
-          "side": "over",
-          "hits": 7,
-          "of": 10,
-          "hit_display": "7",
-          "hit_rate": 0.7,
-          "season_hit_rate": 0.571,
-          "last5_hits": 4,
-          "avg_last10": 3.8,
-          "margin": 1.3,
-          "last5_values": [
-            4.0,
-            7.0,
-            4.0,
-            2.0,
-            5.0
-          ],
-          "last5_opponents": [
-            "vs WSH",
-            "vs UTAH",
-            "vs DET",
-            "vs POR",
-            "vs MIA"
-          ],
-          "season_avg": 3.18,
-          "season_hits": 16,
-          "dvp_rank": 25,
-          "dvp_n": 30,
-          "position_group": "F",
-          "allowed_per_game": 5.0,
-          "allowed_rank": 18,
-          "allowed_n": 30,
-          "allowed_league_avg": 4.9,
-          "vs_opponent_recent": [
-            {
-              "name": "Anthony Davis",
-              "team": "WSH",
-              "date": "12/27",
-              "value": 2.0,
-              "player_id": "6583"
-            },
-            {
-              "name": "Kyshawn George",
-              "team": "WSH",
-              "date": "12/23",
-              "value": 3.0,
-              "player_id": "5174563"
-            },
-            {
-              "name": "OG Anunoby",
-              "team": "NY",
-              "date": "12/21",
-              "value": 3.0,
-              "player_id": "3934719"
-            }
-          ],
-          "last5_made": [
-            4.0,
-            7.0,
-            4.0,
-            2.0,
-            5.0
-          ],
-          "last5_attempts": [
-            13.0,
-            11.0,
-            10.0,
-            10.0,
-            11.0
-          ],
-          "odds": -170,
-          "odds_display": "-170",
-          "sportsbook": "fanatics",
-          "minutes_last10": 36.8,
-          "games_played": 28,
-          "projection": 3.52,
-          "matchup_factor": 1.087,
-          "pace_factor": 1.002,
-          "minutes_projection": 34.7,
-          "minutes_trend": 1.007,
-          "spread": 10.5,
-          "back_to_back": false,
-          "usage_up": false,
-          "score": 8.568,
-          "on_graphic": false,
           "verified": false,
           "verification": {
             "stats": {
@@ -1271,8 +1168,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -127,
-          "odds_display": "-127",
+          "odds": -125,
+          "odds_display": "-125",
           "sportsbook": "betrivers",
           "minutes_last10": 35.5,
           "games_played": 29,
@@ -1374,9 +1271,9 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -120,
-          "odds_display": "-120",
-          "sportsbook": "betmgm",
+          "odds": -115,
+          "odds_display": "-115",
+          "sportsbook": "draftkings",
           "minutes_last10": 34.4,
           "games_played": 30,
           "projection": 25.78,
@@ -1395,6 +1292,109 @@
               "status": "confirmed",
               "recount_hits": 8,
               "detail": "game-log recount 8/10 matches"
+            },
+            "line": {
+              "status": "unverified",
+              "detail": "no ODDS_API_KEY set"
+            },
+            "sources": {
+              "hit_count": "ESPN box scores + ESPN player game logs",
+              "line_price": "Action Network + The Odds API"
+            }
+          }
+        },
+        {
+          "player_id": "4065804",
+          "player_name": "Sam Hauser",
+          "player_full_name": "Sam Hauser",
+          "first_name": "SAM",
+          "last_name": "HAUSER",
+          "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4065804.png",
+          "team": "BOS",
+          "opponent": "vs CLE",
+          "kickoff": "2026-12-29T01:00:00.000Z",
+          "stat": "assists",
+          "prop_label": "ASSISTS",
+          "line": 0.5,
+          "line_display": "0.5",
+          "side": "over",
+          "hits": 7,
+          "of": 10,
+          "hit_display": "7",
+          "hit_rate": 0.7,
+          "season_hit_rate": 0.71,
+          "last5_hits": 4,
+          "avg_last10": 1.6,
+          "margin": 1.1,
+          "last5_values": [
+            1.0,
+            1.0,
+            4.0,
+            2.0,
+            0.0
+          ],
+          "last5_opponents": [
+            "vs WSH",
+            "vs UTAH",
+            "vs DET",
+            "vs POR",
+            "vs MIA"
+          ],
+          "season_avg": 1.32,
+          "season_hits": 22,
+          "dvp_rank": 20,
+          "dvp_n": 30,
+          "position_group": "F",
+          "allowed_per_game": 7.8,
+          "allowed_rank": 11,
+          "allowed_n": 30,
+          "allowed_league_avg": 8.1,
+          "vs_opponent_recent": [
+            {
+              "name": "Anthony Davis",
+              "team": "WSH",
+              "date": "12/27",
+              "value": 1.0,
+              "player_id": "6583"
+            },
+            {
+              "name": "Kyshawn George",
+              "team": "WSH",
+              "date": "12/23",
+              "value": 5.0,
+              "player_id": "5174563"
+            },
+            {
+              "name": "OG Anunoby",
+              "team": "NY",
+              "date": "12/21",
+              "value": 3.0,
+              "player_id": "3934719"
+            }
+          ],
+          "last5_made": null,
+          "last5_attempts": null,
+          "odds": -210,
+          "odds_display": "-210",
+          "sportsbook": "bet365",
+          "minutes_last10": 19.5,
+          "games_played": 31,
+          "projection": 1.54,
+          "matchup_factor": 1.033,
+          "pace_factor": 1.002,
+          "minutes_projection": 20.5,
+          "minutes_trend": 0.985,
+          "spread": 10.5,
+          "back_to_back": false,
+          "usage_up": false,
+          "score": 8.286,
+          "on_graphic": false,
+          "verified": false,
+          "verification": {
+            "stats": {
+              "status": "confirmed",
+              "recount_hits": 7,
+              "detail": "game-log recount 7/10 matches"
             },
             "line": {
               "status": "unverified",
@@ -1491,7 +1491,7 @@
           ],
           "odds": -105,
           "odds_display": "-105",
-          "sportsbook": "fanatics",
+          "sportsbook": "betmgm",
           "minutes_last10": 29.8,
           "games_played": 30,
           "projection": 1.8,
@@ -1592,8 +1592,8 @@
           ],
           "last5_made": null,
           "last5_attempts": null,
-          "odds": -121,
-          "odds_display": "-121",
+          "odds": -123,
+          "odds_display": "-123",
           "sportsbook": "draftkings",
           "minutes_last10": 18.6,
           "games_played": 21,
